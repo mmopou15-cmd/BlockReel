@@ -1,0 +1,6 @@
+{
+  "name": "BlockReel — R6 3D Video Studio",
+  "description": "Create 9:16 vertical 3D R6 blocky-character videos from 30 seconds to 3 minutes with procedural skill animations, multi-clip timelines, camera choreography, captions, sound effects, and WebM export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
